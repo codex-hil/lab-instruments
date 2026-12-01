@@ -18,6 +18,22 @@
       "mac": "02:20:f7:c0:fa:fc",
       "last_observed_ip": "192.168.2.23",
       "hostname": "ing-wyze-cam2-fafc"
+    },
+    {
+      "id": "CAM03",
+      "alias": "Labcam3",
+      "mac": "02:38:ec:8d:20:22",
+      "last_observed_ip": "192.168.2.32",
+      "hostname": "ing-wyze-cam2-2022",
+      "observed_date": "2026-12-01"
+    },
+    {
+      "id": "CAM04",
+      "alias": "Labcam4",
+      "mac": "02:d6:44:5c:30:32",
+      "last_observed_ip": "192.168.2.34",
+      "hostname": "ing-wyze-cam2-3032",
+      "observed_date": "2026-12-01"
     }
   ]
 }
