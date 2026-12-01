@@ -46,3 +46,13 @@ duplikatu. CAM01 miał błędy H.264, problemy timestampów i zmianę DHCP;
 stabilność 72 h nie jest potwierdzona. Nie resetuj ani nie zmieniaj firmware,
 ustawień lub orientacji kamery bez zakresu zadania obejmującego te zmiany.
 Dostęp do obrazu nie upoważnia do uruchamiania drukarki, aktuatorów ani zasilania.
+
+
+## CAM03 / Labcam3 — 2026-12-01
+
+MAC `02:38:ec:8d:20:22`, obserwowany IP `192.168.2.32`, hostname `ing-wyze-cam2-2022`. Snapshot, health RTSP i klip 10 s PASS. Instrukcja: `/home/codex-hil/labcam/docs/CAM03.md`. Użycie: `labcam snapshot Labcam3`. H.264 1920×1080 / 640×360, deklarowane30FPS. Lokalizacja nieprzypisana; bez soak i bez dodania do NAS. Poprzednie adresy w tabeli są historyczne, sprawdzaj MAC/aktualny registry.
+
+
+## CAM04 / Labcam4 — 2026-12-01
+
+MAC `02:d6:44:5c:30:32`, IP obserwowany `192.168.2.34`, hostname `ing-wyze-cam2-3032`. Snapshot, health RTSP, klip10s PASS. `labcam snapshot Labcam4`; instrukcja `/home/codex-hil/labcam/docs/CAM04.md`. H.264 1920×1080 / 640×360, deklarowane30FPS. Kadr w dużej części przesłonięty, lokalizacja nieprzypisana. Bez zmian konfiguracji/NAS i bez soak.
