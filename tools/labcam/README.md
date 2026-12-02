@@ -56,3 +56,8 @@ MAC `02:38:ec:8d:20:22`, obserwowany IP `192.168.2.32`, hostname `ing-wyze-cam2-
 ## CAM04 / Labcam4 — 2026-12-01
 
 MAC `02:d6:44:5c:30:32`, IP obserwowany `192.168.2.34`, hostname `ing-wyze-cam2-3032`. Snapshot, health RTSP, klip10s PASS. `labcam snapshot Labcam4`; instrukcja `/home/codex-hil/labcam/docs/CAM04.md`. H.264 1920×1080 / 640×360, deklarowane30FPS. Kadr w dużej części przesłonięty, lokalizacja nieprzypisana. Bez zmian konfiguracji/NAS i bez soak.
+
+
+## CAM05 / Labcam5 — 2026-12-02
+
+MAC `02:be:75:d8:25:26`, hostname `ing-wyze-cam2-2526`, observed DHCP IP `192.168.2.29`. Canonical details `/home/codex-hil/labcam/docs/CAM05.md`. H.264 1920×1080 /640×360 profiles and one snapshot confirmed; subsequent health/10s recording timed out, so connectivity remains intermittent. `labcam snapshot Labcam5`; do not assume ONLINE. Old .16 conflicted with NAS; renewed only camera DHCP client to get .29. No persistent camera/router/NAS changes or extra soak.

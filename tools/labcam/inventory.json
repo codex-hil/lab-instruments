@@ -34,6 +34,15 @@
       "last_observed_ip": "192.168.2.34",
       "hostname": "ing-wyze-cam2-3032",
       "observed_date": "2026-12-01"
+    },
+    {
+      "id": "CAM05",
+      "alias": "Labcam5",
+      "mac": "02:be:75:d8:25:26",
+      "last_observed_ip": "192.168.2.29",
+      "hostname": "ing-wyze-cam2-2526",
+      "observed_date": "2026-12-02",
+      "status": "intermittent; snapshot succeeded, subsequent health/record timed out"
     }
   ]
 }
